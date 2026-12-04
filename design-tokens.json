@@ -1,18 +1,19 @@
 {
-  "version": "1.0",
+  "version": "3.0",
   "colors": {
     "brand": "#1598CB",
     "graphite": "#4D4D4F",
     "white": "#FFFFFF",
-    "background": "#101419",
-    "panel": "#1B222A",
-    "raised": "#29343E",
-    "border": "#394650",
-    "text": "#EDF2F6",
-    "muted": "#94A4B2",
+    "background": "#101720",
+    "panel": "#202C39",
+    "raised": "#34485D",
+    "border": "#394B5D",
+    "text": "#EDF3F8",
+    "muted": "#A5B6C8",
     "success": "#55D69E",
     "warning": "#F2C15B",
-    "error": "#FF7373"
+    "error": "#FF7373",
+    "gold": "#D5B77B"
   },
   "studio": {
     "feeder": "#1598CB",
@@ -20,7 +21,8 @@
     "robot": "#38C5A0",
     "flow": "#A38BDA",
     "vision": "#D8C65B",
-    "cycle": "#8299B8"
+    "cycle": "#8299B8",
+    "safety": "#8299B8"
   },
   "typography": {
     "ui": "Barlow",
@@ -37,7 +39,22 @@
     24,
     32
   ],
-  "radiusPx": 3,
-  "controlHeightPx": 32,
-  "borderPx": 1
+  "radiusPx": 9,
+  "controlHeightPx": 36,
+  "borderPx": 1,
+  "panelRadiusPx": 16,
+  "themes": {
+    "dark": {
+      "background": "#101720",
+      "panel": "#202C39",
+      "text": "#EDF3F8",
+      "muted": "#A5B6C8"
+    },
+    "light": {
+      "background": "#E7EDF4",
+      "panel": "#FFFFFF",
+      "text": "#172838",
+      "muted": "#536779"
+    }
+  }
 }
