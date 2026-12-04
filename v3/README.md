@@ -1,2 +1,2 @@
-# HELP-TEC Signature Edition V3.0
-Independent design preview, pending final approval. Original logo, Signature Glass, studio accents, floating controls, light/dark/system mode, welcome screen, keyboard command palette. Schematic feeder and demo progress only; other studio selections demonstrate identity colors, not separate applications. Browser and accessibility testing pending. V1 remains authoritative.
+# HELP-TEC Signature V3.0
+Approved visual standard 2026-12-04. See ../design-instructions.md for current rules. Demo only; application-specific browser, accessibility and native tests remain required.
