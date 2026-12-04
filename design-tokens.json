@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "colors": {
+    "brand": "#1598CB",
+    "graphite": "#4D4D4F",
+    "white": "#FFFFFF",
+    "background": "#101419",
+    "panel": "#1B222A",
+    "raised": "#29343E",
+    "border": "#394650",
+    "text": "#EDF2F6",
+    "muted": "#94A4B2",
+    "success": "#55D69E",
+    "warning": "#F2C15B",
+    "error": "#FF7373"
+  },
+  "studio": {
+    "feeder": "#1598CB",
+    "pellet": "#E7A14B",
+    "robot": "#38C5A0",
+    "flow": "#A38BDA",
+    "vision": "#D8C65B",
+    "cycle": "#8299B8"
+  },
+  "typography": {
+    "ui": "Barlow",
+    "numeric": "JetBrains Mono",
+    "bodyPx": 14,
+    "captionPx": 12,
+    "headingPx": 16
+  },
+  "spacingPx": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32
+  ],
+  "radiusPx": 3,
+  "controlHeightPx": 32,
+  "borderPx": 1
+}
